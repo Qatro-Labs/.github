@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-label="Qatro Labs">
+  <defs>
+    <style>
+      .wordmark { font-family: 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: -0.02em; }
+      .tag { font-family: 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif; font-weight: 400; }
+      .label { font-family: 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 0.18em; }
+    </style>
+  </defs>
+
+  <!-- Clinical white field -->
+  <rect x="0" y="0" width="1200" height="360" rx="24" fill="#ffffff"/>
+  <!-- Soft rounded inset frame (hairline gray) -->
+  <rect x="16" y="16" width="1168" height="328" rx="20" fill="none" stroke="#dddddd" stroke-width="2"/>
+  <!-- Rationed coral accent -->
+  <rect x="80" y="112" width="56" height="6" rx="3" fill="#f05454"/>
+
+  <!-- Logo mark (ink), scaled from source 1103 viewBox -->
+  <g transform="translate(940 96) scale(0.155)" fill="#222831">
+    <path d="M93.5 159.5L440.5 8L388.5 416L9.5 498L93.5 159.5Z"/>
+    <path d="M476.5 37.5L440.5 8L388.5 416L426 435L476.5 37.5Z"/>
+    <path d="M9.5 498L388.5 416L426 435L52.5 518L9.5 498Z"/>
+    <path d="M491 422L508 0L909.5 142.5L955.5 541.5L491 422Z"/>
+    <path d="M928 168L909.5 142.5L955.5 541.5L974 560.5L928 168Z"/>
+    <path d="M516.5 449L491 422L955.5 541.5L974 560.5L516.5 449Z"/>
+    <path d="M373.5 623.5L0 530L11 901L353.5 1082.5L373.5 623.5Z"/>
+    <path d="M407.5 640L373.5 623.5L353.5 1082.5L388 1088.5L407.5 640Z"/>
+    <path d="M402 1095.5L481.5 636L951.5 572L841 978.5L402 1095.5Z"/>
+    <path d="M970.5 587.5L951.5 572L841 978.5L859.5 986L970.5 587.5Z"/>
+    <path d="M859.5 986L841 978.5L402 1095.5L433 1103L859.5 986Z"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="78" y="182" class="wordmark" font-size="76" fill="#222831">Qatro</text>
+  <text x="288" y="182" class="wordmark" font-size="76" fill="#30475e">Labs</text>
+
+  <!-- Tagline -->
+  <text x="80" y="236" class="tag" font-size="26" fill="#5a6472">We diagnose the operation, then build the technology that runs it.</text>
+
+  <!-- Label chip -->
+  <text x="80" y="290" class="label" font-size="15" fill="#30475e">CONSULTING · AUTOMATION · SOFTWARE · DATA</text>
+</svg>
