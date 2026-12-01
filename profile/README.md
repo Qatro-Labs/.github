@@ -1,53 +1,32 @@
-<div align="center">
-
 <a href="https://qatrolabs.com">
-  <img src="./assets/banner.svg" alt="Qatro Labs" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.jpg" />
+    <img src="./assets/banner-light.jpg" alt="QatroLabs: Strategy · Automation · Software" width="100%" />
+  </picture>
 </a>
 
-<br />
+# QatroLabs
 
-[![Website](https://img.shields.io/badge/qatrolabs.com-30475E?style=for-the-badge&labelColor=222831)](https://qatrolabs.com)
-&nbsp;
-[![Consulting → Build](https://img.shields.io/badge/consulting%20%E2%86%92%20build-F05454?style=for-the-badge&labelColor=222831)](https://qatrolabs.com)
+Operations and technology consulting, based in Cali, Colombia. We combine strategic consulting, process automation and custom software so your company can scale efficiently.
 
-</div>
-
-<br />
-
-<h3 align="center">We diagnose the operation, then build the technology that runs it.</h3>
-
-<p align="center">
-  Qatro Labs analyzes how a company actually works, finds where growth is stuck,<br />
-  and builds the technology to unblock it — strategy, automation, custom software,<br />
-  and reliable data for decisions, in one focused motion.
-</p>
-
-<br />
-
-## What we do
+## What we build
 
 | | |
 |---|---|
-| **🧭 &nbsp;Consulting** | Diagnose the operation, name the real bottleneck, and map the path to fix it. |
-| **⚙️ &nbsp;Automation** | Remove the manual work that eats the team's week and slows everything down. |
-| **🧩 &nbsp;Software** | Build custom operational tools that fit how the business actually runs. |
-| **📊 &nbsp;Data** | Turn scattered, late numbers into reliable data leaders can decide on. |
-
-<br />
+| **Process automation** | Processes that run on their own, with no manual work. |
+| **Custom software** | The exact piece your operation needs. |
+| **AI agents** | Agents that carry out tasks from start to finish. |
+| **Systems integration** | Your systems, talking to each other. |
 
 ## How we work
 
-**Expert · direct · pragmatic.** Operators who diagnose and build — not consultants who ship decks. We name the pain precisely, promise real impact, and skip the buzzwords. Recognition first, then confidence: *"they get exactly what's wrong with my operation, and they can fix it."*
+1. **Understand.** We map your operation and where it hurts.
+2. **Detect.** We find the opportunity with the most impact.
+3. **Build.** We develop the solution to fit you.
+4. **Scale.** We measure, iterate and scale.
 
-<br />
+## Talk to us
 
-<div align="center">
+[Book a strategy session](https://calendly.com/qatrolabs/sesion-estrategica): 30 minutes, free, no commitment.
 
-### Ready to fix the operation?
-
-**[→ Book a strategy session at qatrolabs.com](https://qatrolabs.com)**
-
-<br />
-<sub>© Qatro Labs · <a href="https://qatrolabs.com">qatrolabs.com</a></sub>
-
-</div>
+[qatrolabs.com](https://qatrolabs.com) · [LinkedIn](https://www.linkedin.com/company/qatrolabs/) · hola@qatrolabs.com
